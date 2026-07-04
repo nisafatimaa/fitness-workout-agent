@@ -1,0 +1,50 @@
+{
+  "fitnessIntake": {
+    "weightLoss": {
+      "input": "I want to lose weight, beginner level, 30 min workouts, no equipment",
+      "expected": {
+        "goal": "weight-loss",
+        "fitnessLevel": "beginner",
+        "duration": 30
+      }
+    },
+    "muscleGain": {
+      "input": "Build muscle, intermediate, 45 min workouts, have dumbbells",
+      "expected": {
+        "goal": "muscle-gain",
+        "fitnessLevel": "intermediate",
+        "duration": 45
+      }
+    }
+  },
+  "exerciseSearch": {
+    "chestNoEquipment": {
+      "input": "Find chest exercises without equipment",
+      "expected": {
+        "category": "strength",
+        "equipment": ["none"]
+      }
+    },
+    "cardioWeightLoss": {
+      "input": "Cardio exercises for weight loss",
+      "expected": {
+        "category": "cardio"
+      }
+    }
+  },
+  "workoutPlan": {
+    "sevenDayPlan": {
+      "input": {
+        "goal": "weight-loss",
+        "days": 7,
+        "duration": 30,
+        "equipment": ["none"],
+        "fitnessLevel": "beginner"
+      },
+      "expected": {
+        "days": 7,
+        "workoutPlanLength": 7
+      }
+    }
+  }
+}
